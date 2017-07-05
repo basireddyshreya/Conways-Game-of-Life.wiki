@@ -21,9 +21,13 @@
 
 #### Objective
 The goal of the game is for the user to move/switch maze walls within a maze in order to prevent monsters (that enter the maze) from leaving. The user can either block the monsters or simply distract them before time is up.
+* moving/switching the walls means simply choosing a wall and it will move either horizontally or vertically (depending on the direction it's facing) and it will simply move as many spaces as is available. So no new walls are being added.
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+As a starting point, the player will choose "play" from the main menu, the game will begin with a timer counting down, and the user will switch the walls until EITHER time is up, and no monsters have escaped; OR a monster escapes before time us up, and the player loses. The player will have a certain number of moves (currently undecided on how many moves/how the number is decided) that they can use to switch the walls.
+This would be a single player game; not social.
+Currently, I am undecided on what specific additions I will add, but a few ideas are more difficult monsters (faster, have powers), villagers in the maze that the player needs to protect, and powerups in the maze that can help monsters or the player. (/+ TOWN MEMBER)
+There is also one main rule to the game = the user cannot directly block the entrances or exit(s).
 
 #### Level Design
 [describe what a typical level or puzzle would look like]
